@@ -8,8 +8,8 @@ I'm **Salome**, a **Master’s student in Embedded Computer Engineering**, passi
 - 🌱 Currently working on my **Master’s thesis**:  
   *“Comparative Analysis of Concurrency Frameworks for Industrial Automation Applications in Rust.”*  
 - 👯 Collaborating on an **Autonomous Railway System** project at **PRTU (Kaiserslautern University)**, focusing on **Rust** and **Docker** for robust, scalable deployment.  
-- 🧠 Developed a **Railway Studio** tool for **designing and monitoring railway systems**, contributing to safer and smarter automation workflows.  
-- 💡 Worked on **TELLME**, a collaborative university project built with two colleagues (a project we’re genuinely proud of!) 
+- 🧠 Developed a [**Railway Studio**](https://github.com/SalomeSulkhanishvili/RailwayStudio) tool for **designing and monitoring railway systems**, contributing to safer and smarter automation workflows.  
+- 💡 Worked on [**TELLME**](https://github.com/SalomeSulkhanishvili/TELLME_project), a collaborative university project built with two colleagues (a project we’re genuinely proud of!) 
 - 📱 Experienced in **Swift** for mobile app development (professionally), and still enjoy diving back into iOS development when the opportunity arises.  
 
 ---
